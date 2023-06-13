@@ -1,14 +1,13 @@
 Для разбора выражения "привет мама" на PHP вы можете использовать функцию str_word_count. Она принимает строку и возвращает массив слов, которые содержатся в выражении. Пример:
 
-$expression = 'привет мама';
-$words = str_word_count($expression, 1);
+`$expression = 'привет мама';`
+`$words = str_word_count($expression, 1);`
 
-print_r($words); // returns Array ( [0] => привет [1] => мама )
+`print_r($words); // returns Array ( [0] => привет [1] => мама )`
 
-ChatGPTBot
 Есть и другие способы разбора строк на слова в PHP. Например, можно использовать функцию explode(), которая разбивает строку на массив по данному разделителю. Пример:
 
-$expression = 'привет мама';
-$words = explode(' ', $expression);
+`$expression = 'привет мама';`
+`$words = explode(' ', $expression);`
 
-print_r($words); // returns Array ( [0] => привет [1] => мама )
+`print_r($words); // returns Array ( [0] => привет [1] => мама )`
